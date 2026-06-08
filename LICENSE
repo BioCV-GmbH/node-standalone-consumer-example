@@ -1,21 +1,77 @@
-MIT License
+BioCV Standalone Consumer Example — Software License Agreement
 
-Copyright (c) 2025 BioCV GmbH
+Copyright (c) 2025–2026 BioCV GmbH. All rights reserved.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+This software, including its source code and documentation (the "Software"), is
+the confidential and proprietary information of BioCV GmbH ("BioCV"). It is
+provided as an integration example for the BioCV Standalone Node. The Software is
+licensed, not sold.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+1. DEFINITIONS
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+   "Authorized Integrator" means a customer, partner, or third party that has
+   entered into a valid commercial or evaluation agreement with BioCV covering
+   the use of BioCV hardware and/or BioCV software.
+
+2. LICENSE GRANT
+
+   Subject to the terms of this Agreement and any separate agreement between the
+   Authorized Integrator and BioCV, BioCV grants each Authorized Integrator a
+   limited, non-exclusive, non-transferable, revocable license to use, copy, and
+   modify the Software, and to incorporate the resulting modifications into the
+   Authorized Integrator's own internal systems, for the sole purpose of
+   integrating those systems with BioCV Standalone Nodes.
+
+3. RESTRICTIONS
+
+   Except as expressly permitted in Section 2, the Authorized Integrator shall
+   not, and shall not permit any third party to:
+
+   (a) distribute, publish, sublicense, sell, rent, lease, or otherwise make the
+       Software (other than the Authorized Integrator's own modifications) available
+       to any third party;
+
+   (b) remove, alter, or obscure any copyright, trademark, or other proprietary
+       notices contained in the Software; or
+
+   (c) use the Software to develop a competing product or service.
+
+4. CONFIDENTIALITY
+
+   The Software contains confidential information of BioCV. The Authorized
+   Integrator shall protect it with at least the same degree of care it uses to
+   protect its own confidential information, and in no event less than reasonable
+   care.
+
+5. OWNERSHIP
+
+   BioCV and its licensors retain all right, title, and interest in and to the
+   Software, including all intellectual property rights therein. No rights are
+   granted other than those expressly set forth in this Agreement.
+
+6. NO WARRANTY
+
+   THE SOFTWARE IS PROVIDED "AS IS" WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT.
+
+7. LIMITATION OF LIABILITY
+
+   IN NO EVENT SHALL BIOCV BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY,
+   WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM, OUT OF, OR
+   IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+8. TERMINATION
+
+   This license terminates automatically if the Authorized Integrator breaches
+   any term of this Agreement or if the underlying agreement with BioCV expires
+   or is terminated. Upon termination, the Authorized Integrator shall cease all
+   use of the Software and destroy all copies in its possession.
+
+9. GENERAL
+
+   In the event of a conflict between this Agreement and a separately signed
+   written agreement between the Authorized Integrator and BioCV, the separately
+   signed agreement shall control.
+
+For licensing inquiries, contact BioCV GmbH.
